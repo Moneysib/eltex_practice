@@ -6,3 +6,4 @@ bin/
 filecopy
 pubsub
 *.copy
+chat
