@@ -7,3 +7,5 @@ filecopy
 pubsub
 *.copy
 chat
+consumer
+producer
