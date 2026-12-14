@@ -1,0 +1,8 @@
+NAME        : PC1[1]
+IP/MASK     : 192.168.1.1/24
+GATEWAY     : 0.0.0.0
+DNS         :
+MAC         : 00:50:79:66:68:00
+LPORT       : 23312
+RHOST:PORT  : 127.0.0.1:23313
+MTU         : 1500
