@@ -6,8 +6,8 @@
 ![Сборка модуля](imgs/Make.png)
 
 ## Проверка автора
-![modinfo](imgs/author)
+![modinfo](imgs/author.png)
 
 ## Загрузка и выгрузка модуля ядра
-![Загрузка и выгрузка модуля ядра](imgs/InsertAndRemoveKernelModule)
+![Загрузка и выгрузка модуля ядра](imgs/InsertAndRemoveKernelModule.png)
 
