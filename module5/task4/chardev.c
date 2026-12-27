@@ -135,7 +135,7 @@ static int __init chardev_init(void)
 	dev = device_create(cls, NULL, dev_number, NULL, DEVICE_NAME);
 	if (IS_ERR(dev))
 	{
-		ret = PTR_ERR(cls);
+		ret = PTR_ERR(dev);
 		pr_err("device_create failed: %d\n", ret);
 		class_destroy(cls);
 		cdev_del(&chardev);
