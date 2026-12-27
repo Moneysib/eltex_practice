@@ -22,7 +22,7 @@ make
 
 ## Информация о модуле
 ```
-modinfo kbleds_sysfs.ko
+modinfo chardev.ko
 ```
 ![информация о модуле](imgs/modinfo.png)
 
