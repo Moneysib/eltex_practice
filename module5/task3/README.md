@@ -26,6 +26,10 @@ https://pastebin.com/qEKTZZcB
 | 6 | | мигает | мигает |
 | 7 | мигает | мигает | мигает |
 
+
+https://github.com/user-attachments/assets/35f68920-4c98-4b36-92a5-2b7928fa3868
+
+
 ## Что сделано
 - Объеденены примеры kbleds и sysfs в один модуль.
 - Таймер заменен на `delayed_work`: `ioctl` вызывается в контексте процесса.
